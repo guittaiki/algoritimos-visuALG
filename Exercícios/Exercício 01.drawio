@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="3rxqcjKC_Xw4zhSQa5GH">
+    <mxGraphModel dx="3011" dy="1740" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-4" edge="1" parent="1" source="eqzzxkMQz_IwyNK1oSZt-1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="eqzzxkMQz_IwyNK1oSZt-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fontSize=20;" value="início" vertex="1">
+          <mxGeometry height="60" width="100" x="-287" y="-269" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fontSize=20;" value="fim" vertex="1">
+          <mxGeometry height="60" width="100" x="-287" y="839" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-7" edge="1" parent="1" source="eqzzxkMQz_IwyNK1oSZt-3" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="eqzzxkMQz_IwyNK1oSZt-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-3" parent="1" style="html=1;strokeWidth=2;shape=manualInput;boundedLbl=1;whiteSpace=wrap;rounded=1;size=26;arcSize=11;fontSize=20;" value="valorInicialCompra" vertex="1">
+          <mxGeometry height="109" width="227" x="-350.5" y="-162" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-8" edge="1" parent="1" source="eqzzxkMQz_IwyNK1oSZt-5" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="eqzzxkMQz_IwyNK1oSZt-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-5" parent="1" style="html=1;strokeWidth=2;shape=manualInput;boundedLbl=1;whiteSpace=wrap;rounded=1;size=26;arcSize=11;fontSize=20;" value="valorFrete" vertex="1">
+          <mxGeometry height="109" width="227" x="-350.5" y="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-10" edge="1" parent="1" source="eqzzxkMQz_IwyNK1oSZt-6" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="eqzzxkMQz_IwyNK1oSZt-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-6" parent="1" style="html=1;strokeWidth=2;shape=manualInput;boundedLbl=1;whiteSpace=wrap;rounded=1;size=26;arcSize=11;fontSize=20;" value="percentualDesconto" vertex="1">
+          <mxGeometry height="109" width="227" x="-350.5" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-12" edge="1" parent="1" source="eqzzxkMQz_IwyNK1oSZt-9" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="eqzzxkMQz_IwyNK1oSZt-11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontSize=20;" value="valorDesconto ← (valorInicialCompra + valorFrete) * percentualDesconto / 100" vertex="1">
+          <mxGeometry height="100" width="777" x="-625.5" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-14" edge="1" parent="1" source="eqzzxkMQz_IwyNK1oSZt-11" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="eqzzxkMQz_IwyNK1oSZt-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fontSize=20;" value="valorFinalCompra ← valorInicialCompra - valorDesconto" vertex="1">
+          <mxGeometry height="100" width="658" x="-566" y="472" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-15" edge="1" parent="1" source="eqzzxkMQz_IwyNK1oSZt-13" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="eqzzxkMQz_IwyNK1oSZt-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqzzxkMQz_IwyNK1oSZt-13" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.display;whiteSpace=wrap;fontSize=20;" value="valorFinalCompra, percentualDesconto,&lt;div&gt;valorDesconto&lt;/div&gt;" vertex="1">
+          <mxGeometry height="142" width="248" x="-361" y="638" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
